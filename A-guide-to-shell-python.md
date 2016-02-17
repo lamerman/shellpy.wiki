@@ -46,7 +46,32 @@ You can iterate over lines of result stdout
     for line in result:
         print line.upper()
 
-and so on. You can find here more details about Result or InteractiveResult.
+and so on. 
+
+It also has syntactic sugar for some operations like checking result for zero
+
+    result = `ls -l
+    if result:
+        print 'Return code for ls -l was 0'
+
+Or getting stdout
+
+    result = `ls -l
+    print result
+
+You can find here more details about Result or InteractiveResult.
+
+# Hello World
+
+I assume you already installed shell python as described in readme. Let's create a file `helloworld.spy` with the following content
+
+    p`echo Hello World!
+
+And execute it
+
+    shellpy helloworld.spy
+
+You should see the output `Hello World!`. As you can see shellpy files have extension `.spy` and have to be executed with `shellpy` script from the installation. You've just wrote your first shell python script!
 
 ## Integration with python and code reuse
 
