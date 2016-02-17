@@ -1,8 +1,8 @@
-# Preface - Why do we need shell python?
+## Preface - Why do we need shell python?
 
 For many people bash/sh seem to be pretty complicated. An example would be regular expressions, working with json/yaml/xml, named arguments to script parsing and so on. There are many things that are much easier in python to understand and work with.
 
-# Introduction
+## Introduction
 
 Shell python has no differences from python except for one. Grave accent symbol (`) does not mean eval, but execution of shell commands. So
 
@@ -48,7 +48,7 @@ You can iterate over lines of result stdout
 
 and so on. You can find here more details about Result or InteractiveResult.
 
-# Integration with python and code reuse
+## Integration with python and code reuse
 
 As it was said before shellpython does not differ a lot from ordinary python. You can import python modules and use them as usual
 
