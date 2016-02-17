@@ -1,8 +1,8 @@
-## Preface - Why do we need shell python?
+# Preface - Why do we need shell python?
 
 For many people bash/sh seem to be pretty complicated. An example would be regular expressions, working with json/yaml/xml, named arguments to script parsing and so on. There are many things that are much easier in python to understand and work with.
 
-## Introduction
+# Introduction
 
 Shell python has no differences from python except for one. Grave accent symbol (`) does not mean eval, but execution of shell commands. So
 
@@ -48,7 +48,7 @@ You can iterate over lines of result stdout
 
 and so on. You can find here more details about Result or InteractiveResult.
 
-## Integration with python and code reuse
+# Integration with python and code reuse
 
 As it was said before shellpython does not differ a lot from ordinary python. You can import python modules and use them as usual
 
@@ -57,7 +57,7 @@ As it was said before shellpython does not differ a lot from ordinary python. Yo
     `mkdir /tmp/mydir
     os.path.exists('/tmp/mydir') # True
 
-And you can do the same with shellpython modules. Suppose you have shellpy module `common` as in examples directory. So This is how it looks
+And you can do the same with shellpython modules. Suppose you have shellpy module `common` as in examples directory. So this is how it looks
 
     ls common/
     common.spy  __init__.spy
@@ -73,4 +73,8 @@ A simple function that returns Result of `echo 5` execution. How is it used how 
     
     print('Result of imported function is ' + str(common_func()))
 
-Note that the `common` directory must be in pythonpath to be imported
+Note that the `common` directory must be in pythonpath to be imported.
+
+### How does import work?
+
+It uses import hooks described in [PEP 0302 -- New Import Hooks](https://www.python.org/dev/peps/pep-0302/). So, whenever importer finds a shellpy module or a file with .spy extension and with the name that you import, it will try to first preprocess it from shellpy to python and then import it using standard python import. Once preprocessed, the file is cached in your system temp directory and the second time it will be just imported directly.
