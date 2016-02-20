@@ -22,18 +22,18 @@ In the source code we have an example of interactive script in the file ```examp
     
     welcome_text = result.sreadline()
 
-```example/allinone/hello.py``` is iexecuted here in interactive mode and we receive InteractiveResult. To run command in interactive mode user needs to put the ```i``` argument before the command. Arguments are described in more details here.
+```example/allinone/hello.py``` is executed here in interactive mode and we receive InteractiveResult. To run command in interactive mode user needs to put the ```i``` argument before the command. Arguments are described in more details here.
 
 ### Interactive result
 
 Interactive result has the following fields
 
-```stdout``` a Stream of stdout. You can read lines from stdout with it. More details about [Stream](#Stream).
+```stdout``` a [Stream](#stream) of stdout. You can read lines from stdout with it. More details about [Stream](#stream).
 result
 
-```stderr``` a Stream of stderr
+```stderr``` a [Stream](#stream) of stderr
 
-```stdin``` a Stream of stdin. Using it you can write something to processes being executed.
+```stdin``` a [Stream](#stream) of stdin. Using it you can write something to processes being executed.
 
 ```returncode``` return code of the command executed. When you access returncode it will first wait until the process ends.
 
