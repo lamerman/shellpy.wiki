@@ -28,7 +28,7 @@ In the source code we have an example of interactive script in the file ```examp
 
 Interactive result has the following fields
 
-```stdout``` a Stream of stdout. You can read lines from stdout with it. More details about Stream.
+```stdout``` a Stream of stdout. You can read lines from stdout with it. More details about [Stream](#Stream).
 result
 
 ```stderr``` a Stream of stderr
@@ -49,4 +49,4 @@ By default means that in the future this may be configured somehow.
 
 As you can see there are now only operation on whole lines, so you cannot read only one character. The assumption was that other operations are very rarely needed in practice, but may be in the future this ability will be added. Looking at the code it seems like it is possible to use ```_file``` directly from the stream but it was made protected purposely as internal implementation may change and it will be not possible to provide this interface anymore.
 
-The names of ```sreadline``` and ```swriteline``` are also slightly different from default ```readline``` ```writeline``` because they have different interfaces not to confuse users.
+The names of ```sreadline``` and ```swriteline``` are also slightly different from default ```readline``` ```writeline``` (not to confuse users) because they have different interfaces.
