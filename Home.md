@@ -2,8 +2,8 @@
 
 [Interactive mode](https://github.com/lamerman/shellpy/wiki/Interactive-mode)
 
-[Constants]()
+[Constants](https://github.com/lamerman/shellpy/wiki/Constants)
 
-[Params]()
+[Params](https://github.com/lamerman/shellpy/wiki/Parameters)
 
 [Capture of variables]()
