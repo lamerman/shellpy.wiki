@@ -26,7 +26,7 @@ In the source code we have an example of interactive script in the file ```examp
 
 ### Interactive result
 
-Interactive resulthas the following fields
+Interactive result has the following fields
 
 ```stdout``` a Stream of stdout. You can read lines from stdout with it. More details about Stream.
 result
