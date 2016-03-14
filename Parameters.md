@@ -11,3 +11,5 @@ Description of parameters:
 `e` print all stderr of executed commands.
 
 `i` executes command in [Interactive Mode](https://github.com/lamerman/shellpy/wiki/Interactive-mode). If no ```i``` is provided then by default [Simple Mode](https://github.com/lamerman/shellpy/wiki/Simple-mode) is used.
+
+`n` suppress raising `core.NonZeroReturnCodeError` for a specific command when `config.EXIT_ON_ERROR` is `True`. It may be useful if the command return non zero result even if finished successfully.
