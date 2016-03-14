@@ -1,4 +1,4 @@
-There are several constants available. Here is the list of them with default values
+There are several constants available that can be set by user in the `config` module. Here is the list of them with default values
     
 ```PRINT_ALL_COMMANDS = False``` prints all commands being executed
 
