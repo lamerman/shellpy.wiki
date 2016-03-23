@@ -22,14 +22,6 @@ Result is a class that provides several properties to you:
 
 ###Syntactic sugar
 
-You can easily check that return code is zero like this
-
-    result = `ls -l somedir
-    if result:
-        print('Return code is 0')
-    else:
-        print('Return code is not zero')
-
 It is possible to iterate over lines of result
 
     result = `ls -l somedir
