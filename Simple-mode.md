@@ -47,11 +47,3 @@ Extract stdout from result
     print result
 
 The latest is equivalent to ```print str(result)``` or ```print result.stdout```
-
-###Experimental mode
-
-Experimental mode is a behavior of shellpy that maybe will be default in the future, but not yet. In the experimental mode every non zero return code causes an exception NonZeroReturnCodeError to be raised. User in this mode is supposed to handle errors not with IF but with EXCEPT. Rationale for this is that most likely people do not handle errors for all lines of shell code and there is not way to make them handle it like in Go. Thus it is easy to skip an error in shell and continue execution with it not even noticing it without verbose output turned on. The mode with exception solves this problem well. It is a python way and makes you see all the errors.
-
-To run scripts in experimental mode simply add `-x` parameter to `shellpy` like `shellpy -x my.spy`. If you use shellpython directly from python, then set `config.EXIT_ON_ERROR` to `True`, it will have the same behavior.
-
-If the exception was not handled by user, the script will stop working and print stacktrace, returncode and stderr of the failed command.
