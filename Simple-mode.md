@@ -6,7 +6,7 @@ will not return until it is finished. When it's done a Result of the execution b
 
     result = `ping -n 4 8.8.8.8
 
-###Result
+### Result
 
 Result is a class that provides several properties to you:
 
