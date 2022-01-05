@@ -6,4 +6,4 @@
 
 [Params](https://github.com/lamerman/shellpy/wiki/Parameters)
 
-[Capture of variables]()
+[Capture python variables in shell](https://github.com/lamerman/shellpy/wiki/Capture-variables)
