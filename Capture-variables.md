@@ -1,4 +1,4 @@
-It's possible to use python variables directly in the shell scripts. An example:
+It's possible to use python variables directly in shell scripts. An example:
 
     import json
     import os
