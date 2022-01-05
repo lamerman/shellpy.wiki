@@ -1,9 +1,10 @@
 [Simple mode](https://github.com/lamerman/shellpy/wiki/Simple-mode)
 
-[Interactive mode](https://github.com/lamerman/shellpy/wiki/Interactive-mode)
-
-[Constants](https://github.com/lamerman/shellpy/wiki/Constants)
+[Capture python variables in shell](https://github.com/lamerman/shellpy/wiki/Capture-variables)
 
 [Params](https://github.com/lamerman/shellpy/wiki/Parameters)
 
-[Capture python variables in shell](https://github.com/lamerman/shellpy/wiki/Capture-variables)
+[Constants](https://github.com/lamerman/shellpy/wiki/Constants)
+
+[Interactive mode](https://github.com/lamerman/shellpy/wiki/Interactive-mode)
+
